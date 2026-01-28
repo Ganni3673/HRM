@@ -1,0 +1,41 @@
+.navbar {
+  height: 64px;                 /* slightly taller */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;          /* 🔑 center vertically */
+  justify-content: space-between;
+  padding: 0 32px;
+  color: white;
+}
+
+/* Right section */
+.nav-right {
+  display: flex;
+  align-items: center;          /* 🔑 keep everything in one line */
+  gap: 24px;                    /* space between items */
+}
+
+/* Links */
+.nav-right a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  white-space: nowrap;          /* 🔑 prevent wrapping */
+}
+
+/* Logout button */
+.nav-right button {
+  height: 36px;                 /* 🔑 same visual height as links */
+  padding: 0 16px;
+  border-radius: 8px;
+  border: none;
+  background: white;
+  color: #4f46e5;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;          /* 🔑 prevent wrapping */
+}
+
+.nav-right button:hover {
+  background: #e0e7ff;
+}
